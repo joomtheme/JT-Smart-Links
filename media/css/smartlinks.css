@@ -1,0 +1,16 @@
+/* JT Smart Links | GPL-2.0-or-later */
+.jt-smartlinks-trigger{display:inline-flex;align-items:center;justify-content:center;vertical-align:baseline;margin-inline-start:.15em;padding:0 .2em;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;line-height:1.2}
+.jt-smartlinks-trigger:focus-visible,.jt-smartlinks-panel :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.jt-smartlinks-panel{--jt-bg:#fff;--jt-fg:#252525;--jt-border:#dedede;position:fixed;inset:auto;margin:0;z-index:2147483647;display:flex;align-items:center;gap:8px;box-sizing:border-box;width:max-content;max-width:min(440px,calc(100vw - 16px));padding:8px 11px;border:1px solid var(--jt-border);border-radius:28px;background:var(--jt-bg);color:var(--jt-fg);box-shadow:0 5px 18px #0002;font:14px/1.4 system-ui,sans-serif;text-align:start;overflow:visible}
+.jt-smartlinks-panel[hidden]{display:none!important}
+.jt-smartlinks-panel[data-theme="dark"]{--jt-bg:#252525;--jt-fg:#eee;--jt-border:#555}
+@media(prefers-color-scheme:dark){.jt-smartlinks-panel[data-theme="auto"]{--jt-bg:#252525;--jt-fg:#eee;--jt-border:#555}}
+.jt-smartlinks-globe{font-size:22px;line-height:1;flex:none}
+.jt-smartlinks-panel .jt-smartlinks-url{color:inherit;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:underline}
+.jt-smartlinks-panel .jt-smartlinks-action{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:transparent;color:inherit;font:20px/1 system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.jt-smartlinks-panel .jt-smartlinks-action:hover{background:#8882}
+.jt-smartlinks-status{position:absolute;inset-inline-end:0;top:100%;max-width:100%;background:var(--jt-bg);color:var(--jt-fg);border-radius:8px;padding:3px 8px;box-shadow:0 3px 8px #0002}
+.jt-smartlinks-status:empty{padding:0;box-shadow:none}
+@media(pointer:coarse){.jt-smartlinks-trigger{min-width:32px;min-height:32px}.jt-smartlinks-panel .jt-smartlinks-action{width:44px;height:44px}}
+.jt-smartlinks-panel [hidden]{display:none!important}
+.jt-smartlinks-favicon{width:20px;height:20px;object-fit:contain;flex:none}

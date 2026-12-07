@@ -1,0 +1,9 @@
+{
+  "name": "plg_system_jtsmartlinks",
+  "version": "0.1.0",
+  "license": "GPL-2.0-or-later",
+  "assets": [
+    {"name":"plg_system_jtsmartlinks","type":"script","uri":"plg_system_jtsmartlinks/smartlinks.js","dependencies":["core"],"attributes":{"type":"module"}},
+    {"name":"plg_system_jtsmartlinks","type":"style","uri":"plg_system_jtsmartlinks/smartlinks.css"}
+  ]
+}

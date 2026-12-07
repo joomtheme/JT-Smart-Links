@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_JTSMARTLINKS</name>
+    <author>JoomTheme</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 JoomTheme</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>support@joomtheme.com</authorEmail>
+    <authorUrl>https://joomtheme.com</authorUrl>
+    <version>0.1.0</version>
+    <description>PLG_SYSTEM_JTSMARTLINKS_DESCRIPTION</description>
+    <namespace path="src">Joomtheme\Plugin\System\JtSmartLinks</namespace>
+    <files>
+        <folder plugin="jtsmartlinks">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+        <filename>LICENSE</filename>
+        <filename>README.md</filename>
+    </files>
+    <media folder="media" destination="plg_system_jtsmartlinks">
+        <filename>joomla.asset.json</filename>
+        <folder>js</folder>
+        <folder>css</folder>
+    </media>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_jtsmartlinks.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_jtsmartlinks.sys.ini</language>
+        <language tag="tr-TR">language/tr-TR/plg_system_jtsmartlinks.ini</language>
+        <language tag="tr-TR">language/tr-TR/plg_system_jtsmartlinks.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="external" type="radio" label="PLG_SYSTEM_JTSMARTLINKS_EXTERNAL" default="1" layout="joomla.form.field.radio.switcher" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+                <field name="internal" type="radio" label="PLG_SYSTEM_JTSMARTLINKS_INTERNAL" default="0" layout="joomla.form.field.radio.switcher" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+                <field name="administrator" type="radio" label="PLG_SYSTEM_JTSMARTLINKS_ADMIN" default="0" layout="joomla.form.field.radio.switcher" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+                <field name="theme" type="list" label="PLG_SYSTEM_JTSMARTLINKS_THEME" default="auto" validate="options"><option value="auto">PLG_SYSTEM_JTSMARTLINKS_AUTO</option><option value="light">PLG_SYSTEM_JTSMARTLINKS_LIGHT</option><option value="dark">PLG_SYSTEM_JTSMARTLINKS_DARK</option></field>
+                <field name="delay" type="number" label="PLG_SYSTEM_JTSMARTLINKS_DELAY" default="180" min="0" max="1000" step="10" filter="integer" />
+                <field name="favicon" type="radio" label="PLG_SYSTEM_JTSMARTLINKS_FAVICON" description="PLG_SYSTEM_JTSMARTLINKS_FAVICON_DESC" default="0" layout="joomla.form.field.radio.switcher" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+            </fieldset>
+            <fieldset name="advanced">
+                <field name="scope" type="text" label="PLG_SYSTEM_JTSMARTLINKS_SCOPE" default="body" filter="string" />
+                <field name="exclude" type="textarea" label="PLG_SYSTEM_JTSMARTLINKS_EXCLUDE" default="header, footer, nav, .btn, [role=&quot;button&quot;]" rows="3" filter="string" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
